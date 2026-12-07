@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;color:#333;background:#fff}
+.header{display:flex;align-items:center;justify-content:space-between;padding:18px 20px}
+.logo{font-size:52px;font-weight:900;font-style:italic;color:#000;text-decoration:none;letter-spacing:1px;line-height:1}
+.menu{display:flex;gap:37px}
+.menu a{color:#555;text-decoration:none;font-size:16px}
+.menu a:hover{color:#000}
+.tools{display:flex;align-items:center;gap:22px}
+.ico{width:22px;height:22px;fill:none;stroke:#111;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cart{position:relative}
+.cart b{position:absolute;top:-10px;right:-10px;background:#e8c53a;color:#000;font-size:11px;
+  width:17px;height:17px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.search{display:flex;align-items:center;border:1px solid #ddd;border-radius:25px;padding:0 14px;width:212px;height:43px}
+.search input{border:0;outline:0;flex:1;width:100%;font-size:15px;background:none}
+main{padding:0 80px}
+h2{font-weight:400;font-size:28px;margin:48px 0 70px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.card{border:1px solid #e3e3e3;border-radius:4px;padding:9px;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.card img{width:100%;aspect-ratio:244/387;object-fit:cover;display:block}
+.card h3{font-weight:400;font-size:20px;margin:8px 0 4px}
+.card .price{font-size:16px;margin:0 0 8px}
+.card button{background:#fff;border:1px solid #d9c24a;border-radius:3px;width:54px;height:41px;cursor:pointer}
+.card button:hover{background:#fbf3c8}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}.menu{display:none}main{padding:0 24px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.search{width:140px}}

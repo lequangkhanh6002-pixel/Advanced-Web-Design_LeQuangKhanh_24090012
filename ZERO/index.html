@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZËRO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">ZËRO</a>
+    <nav class="menu">
+      <a href="#">TRANG CHỦ</a><a href="#">DESIGN</a><a href="#">VÁY</a>
+      <a href="#">ÁO</a><a href="#">QUẦN</a><a href="#">ABOUT</a>
+    </nav>
+    <div class="tools">
+      <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/></svg>
+      <span class="cart">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M2 3h3l3 12h11l2-8H6"/><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></svg>
+        <b id="cart-count">0</b>
+      </span>
+      <form class="search" onsubmit="return false">
+        <input type="text" placeholder="Search..">
+        <svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <h2>Sản phẩm bán chạy</h2>
+    <section class="grid" id="products"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
