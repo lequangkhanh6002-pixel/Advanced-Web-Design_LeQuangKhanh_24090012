@@ -1,0 +1,8 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+h1 { color: #c00; }
+li { margin: 10px 0; font-size: 18px; }
